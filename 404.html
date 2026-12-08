@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ملف الأداء الوظيفي — مجودة</title>
+<link rel="icon" href="/favicon.png">
+<script>
+/* عنوان مكتوب غلط (حروف كبيرة، تهجئة قريبة، أو بالعربي) يتحوّل للأداة الصحيحة */
+(function(){
+  var p=decodeURIComponent(location.pathname).toLowerCase().replace(/\/+$/,"");
+  var R=[["wakeel",/wak|wek|wkl|وكيل|وكيله|وكيلة|deputy/],["qaed",/qa|qai|ka?ed|قائد|قايد|قائده|قائدة|principal|leader/],["muwajjih",/muwa|mowa|muwj|mowj|موجه|مرشد|counsel/],["",/teacher|moalem|mo3alem|معلم|معلمة|معلمه|^\/index/]];
+  for(var i=0;i<R.length;i++){if(R[i][1].test(p)){location.replace("/"+(R[i][0]?R[i][0]+"/":"")+location.search+location.hash);return}}
+})();
+</script>
+<style>
+body{margin:0;font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#f6f8f8;color:#16302f;display:grid;place-items:center;min-height:100vh;padding:20px;box-sizing:border-box}
+main{background:#fff;border:1px solid #dde7e6;border-radius:16px;padding:28px 24px;max-width:460px;width:100%;text-align:center}
+h1{font-size:20px;margin:0 0 8px}p{color:#5b7476;margin:0 0 18px;line-height:1.8}
+a{display:block;padding:12px 14px;margin:8px 0;border-radius:12px;border:1px solid #dde7e6;color:#0a6d73;text-decoration:none;font-weight:600}
+a:hover{background:#eef6f5}
+</style>
+</head>
+<body>
+<main>
+<h1>الصفحة غير موجودة</h1>
+<p>يبدو أن الرابط مكتوب بشكل مختلف. اختر ملفك:</p>
+<a href="/">ملف الأداء الوظيفي للمعلم</a>
+<a href="/wakeel/">ملف الأداء الوظيفي لوكيل/ـة المدرسة</a>
+<a href="/qaed/">ملف الأداء الوظيفي لقائد/ـة المدرسة</a>
+<a href="/muwajjih/">ملف الأداء الوظيفي للموجه/ـة الطلابي/ـة</a>
+</main>
+</body>
+</html>
